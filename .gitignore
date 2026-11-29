@@ -1,0 +1,26 @@
+# Local source datasets: download from Cricsheet instead of committing archives.
+/source_data/*
+!/source_data/README.md
+*.zip
+*.gz
+
+# Credentials and local connection configuration
+.env
+.env.*
+!.env.example
+.snowflake/
+connections.toml
+config.toml
+*.pem
+*.p8
+*.key
+*.pfx
+*.p12
+
+# Local tooling and temporary files
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
