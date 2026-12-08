@@ -116,3 +116,5 @@ BEGIN
     RETURN 'Fact tables refreshed successfully';
 END;
 $$;
+
+CALL CRICKET_DB.CONSUMPTION.SP_LOAD_FACTS();

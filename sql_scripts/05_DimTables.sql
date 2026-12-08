@@ -210,3 +210,5 @@ BEGIN
     RETURN 'Dimension tables refreshed successfully';
 END;
 $$;
+
+CALL CRICKET_DB.CONSUMPTION.SP_LOAD_DIMENSIONS();

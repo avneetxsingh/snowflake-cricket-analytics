@@ -197,3 +197,5 @@ LATERAL FLATTEN(
     RETURN 'CLEAN layer refreshed successfully';
 END;
 $$;
+
+CALL CRICKET_DB.CLEAN.SP_LOAD_CLEAN();
