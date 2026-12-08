@@ -1,62 +1,42 @@
-# Architecture and design decisions
+# Architecture
 
-Status: proposed design; implementation and validation are pending.
+The pipeline uses four schemas in `CRICKET_DB`.
 
-## Layers
+| Schema | Objects | Purpose |
+| --- | --- | --- |
+| LAND | `MY_STG`, `JSON_FILE_FORMAT` | Store uploaded source files and describe their JSON format |
+| RAW | `MATCH_RAW_TBL`, `MATCH_LATEST_V`, pipeline procedure, task and run log | Append raw match sections and select one current revision |
+| CLEAN | Match, player participation, delivery and official tables; wicket and quality views | Extract typed columns and retain the delivery grain |
+| CONSUMPTION | Six dimensions, two facts, reporting and quality views | Support business queries |
 
-| Schema | Responsibility |
-| --- | --- |
-| LAND | Internal stage and JSON file format for initial file ingestion |
-| RAW | Complete JSON payload and file/ingestion metadata, retaining source versions |
-| CLEAN | Typed relational match, player participation, delivery and official records |
-| CONSUMPTION | Dimensions, facts and reporting views |
+## Row grains and keys
 
-The warehouse uses ELT: load source data first, then transform it inside Snowflake.
+| Object | One row represents | Key |
+| --- | --- | --- |
+| MATCH_RAW_TBL | One loaded source document version | Filename, content key and load metadata |
+| MATCH_LATEST_V / MATCH_DETAIL_CLEAN | One current match | MATCH_ID derived from numeric filename |
+| PLAYER_CLEAN_TBL | One match/team/player participation | MATCH_ID, TEAM_NAME, PLAYER_REGISTRY_ID |
+| DELIVERY_CLEAN_TBL / DELIVERY_FACT | One delivery event | MATCH_ID, INNINGS_NUMBER, OVER_NUMBER, DELIVERY_NUMBER |
+| OFFICIAL_CLEAN_TBL | One official's match role | MATCH_ID, OFFICIAL_TYPE, OFFICIAL_REGISTRY_ID |
+| WICKET_EVENT_V | One dismissal event on a delivery | Delivery key plus WICKET_EVENT_NUMBER |
+| MATCH_FACT | One current match | MATCH_ID |
 
-## Proposed table grains
+Innings numbers start at 1. Source over numbers start at 0. `DELIVERY_NUMBER` is the delivery's array position plus 1, so wides and no-balls do not collapse onto legal-ball numbers.
 
-| Dataset | One row represents |
-| --- | --- |
-| Raw match | One ingested version of a source match document |
-| Clean match | One current match |
-| Match player | One player's participation for one team in one match |
-| Clean delivery / delivery fact | One delivery event in a match, identified using innings, over and delivery-array position |
-| Match official | One person's assignment to one official role in one match |
-| Match fact | One current match, with team-role keys and match outcome |
-| Player dimension | One identified player; prefer the source registry identifier over name-only matching |
-| Team dimension | One team |
-| Venue dimension | One identified venue; resolve naming differences explicitly |
-| Date dimension | One calendar date |
-| Match type dimension | One match type |
-| Official dimension | One identified official |
+Dimensions are `TEAM_DIM`, `PLAYER_DIM`, `VENUE_DIM`, `DATE_DIM`, `MATCH_TYPE_DIM` and `OFFICIAL_DIM`. Player identities come from the Cricsheet registry. Names are descriptive, not keys. The current name rule uses `MAX(name)` as a deterministic representative when a registry ID has multiple spellings; it is not a timestamp-based latest-name rule. Venue plus null-safe city is the venue business key. The date dimension contains 30,000 dates from 1970-01-01.
 
-Delivery facts need distinct player references for batter, bowler and non-striker, and distinct batting/bowling team references. Multiple officials and player-of-match awards must not multiply delivery rows when joined. Separate child tables or bridges will represent those relationships.
+The player dimension is joined separately for batter, bowler and non-striker. Team keys are also role-specific. Wicket events are aggregated to delivery grain before joining the fact, avoiding duplicated runs on deliveries with multiple events. Official roles remain available in the clean table; they are not joined directly into delivery facts.
 
-## Ingestion and revisions
+## Source preservation and revisions
 
-- Preserve the complete payload, filename, match identifier, source revision, content hash and ingestion timestamp.
-- Keep match identity separate from source file version and load identity.
-- Define the accepted current revision per match before publishing clean and gold data.
-- On a corrected match, replace or reconcile its affected child records transactionally. Upserting only new delivery keys would leave stale deliveries when a revision removes events.
-- Validate uniqueness before `MERGE`; `MERGE` alone is not a guarantee against duplicate source keys.
-- Prove safe reruns with an unchanged batch and with a revised-match test case.
+RAW retains `META`, `INFO`, `INNINGS` and source metadata. Original uploaded files remain on the stage; the SQL does not purge them. RAW is transient, so the source files and their own backup remain important for recovery.
 
-The exact hash expression, tie-breaking policy and retention settings remain to be implemented and documented.
+`MATCH_LATEST_V` selects the highest source revision per filename-based match ID, then source modification time, load timestamp and content key. Lower revisions remain in RAW. Corrected files should use a new stage path. Full refresh of derived tables removes old child events when the new revision has fewer deliveries. Same-revision conflicting files need investigation; the deterministic tie-breaker does not establish which source is semantically correct.
 
-## Automation boundary
+## Running and recovery
 
-The first version uses manual file upload and batch `COPY INTO`. Later, streams, procedures and tasks will support incremental transformations. Azure Blob Storage, event notifications, an external stage and Snowpipe are planned for event-driven ingestion.
+`SP_RUN_PIPELINE` writes a RUNNING log record, loads raw data, refreshes clean tables, checks clean data, updates dimensions, refreshes facts, checks final data, and marks the run SUCCEEDED. An exception marks the run FAILED and is raised to the caller/task.
 
-Uploading files into storage and obtaining files from Cricsheet are distinct operations. Source acquisition is manual in the initial scope.
+The optional task calls this procedure using `CRICKET_WH`. It is created suspended and prevents overlapping scheduled task executions. Manual calls must also be serialized by the operator. The older tutorial root task is suspended to avoid competing pipelines. Its source scripts are preserved in the original workspace.
 
-## Metric definitions to resolve
-
-- Batter runs versus total team runs, including extras.
-- Legal deliveries and runs conceded for bowling economy.
-- Bowler-attributable wickets versus team wickets.
-- Treatment of ties, no-results, revised targets, super overs and incomplete innings.
-- Win-percentage denominator and minimum sample size for rankings.
-
-## Operations
-
-Warehouse sizing, auto-suspend, role privileges, recovery settings and failure handling will be chosen during implementation. Tasks and pipes should be enabled only after the batch path passes validation. Monitor failures and reconcile source-to-reporting counts at each milestone.
+DDL refreshes commit separately. A failure can leave a partially refreshed warehouse; fix the input or SQL, rerun, and confirm every final check passes before using reports. This implementation is for a small portfolio dataset, not a production atomic publication system.

@@ -1,3 +1,5 @@
+USE WAREHOUSE CRICKET_WH;
+
 -- These checks return counts of problems. A healthy run has zero problems.
 CREATE OR REPLACE VIEW CRICKET_DB.CLEAN.DATA_QUALITY_V AS
 WITH source_deliveries AS (

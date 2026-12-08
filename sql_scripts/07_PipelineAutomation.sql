@@ -1,3 +1,5 @@
+USE WAREHOUSE CRICKET_WH;
+
 -- One task calls one procedure. Clean and fact tables are rebuilt for this small dataset.
 -- Existing tutorial task graph stays suspended to avoid two competing pipelines.
 ALTER TASK IF EXISTS CRICKET_DB.RAW.TASK_LOAD_RAW SUSPEND;

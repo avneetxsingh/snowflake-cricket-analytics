@@ -1,3 +1,5 @@
+USE WAREHOUSE CRICKET_WH;
+
 -- Dimensions retain surrogate keys across refreshes.
 CREATE TABLE IF NOT EXISTS
 CRICKET_DB.CONSUMPTION.TEAM_DIM

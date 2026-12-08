@@ -1,3 +1,5 @@
+USE WAREHOUSE CRICKET_WH;
+
 -- One row per match and one row per delivery event.
 -- Wickets are aggregated before joining to avoid multiplying deliveries.
 CREATE OR REPLACE PROCEDURE

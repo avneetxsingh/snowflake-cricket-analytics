@@ -1,3 +1,5 @@
+USE WAREHOUSE CRICKET_WH;
+
 -- Refresh four clean tables from the current accepted raw revisions.
 -- Rebuilding the small dataset also removes deliveries deleted by a revision.
 CREATE OR REPLACE PROCEDURE CRICKET_DB.CLEAN.SP_LOAD_CLEAN()

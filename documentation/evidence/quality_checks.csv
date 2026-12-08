@@ -1,0 +1,20 @@
+CHECK_NAME,STATUS,VIOLATIONS
+Source matches available,PASS,0
+Match attributes agree with raw,PASS,0
+Delivery counts and runs agree with raw per match,PASS,0
+Unique match keys,PASS,0
+Unique delivery keys,PASS,0
+Unique player participation keys,PASS,0
+Required match fields,PASS,0
+Required delivery fields,PASS,0
+Nonnegative runs and correct run components,PASS,0
+Legal delivery flags,PASS,0
+Wicket event counts,PASS,0
+Player identities present,PASS,0
+Fact matches cover clean matches,PASS,0
+Fact delivery values agree with clean,PASS,0
+Unique fact match keys,PASS,0
+Unique fact delivery keys,PASS,0
+Fact match dimension keys present,PASS,0
+Fact delivery dimension keys resolve,PASS,0
+Bowler wickets reconcile,PASS,0

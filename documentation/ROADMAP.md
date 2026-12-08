@@ -1,36 +1,15 @@
-# Project roadmap
+# Project scope
 
-Repository planning and scaffolding are complete. All execution milestones remain pending unless checked below.
+This repository implements the small Snowflake-only version: internal staging, raw ingestion, clean transformations, dimensions/facts, quality checks, a pipeline procedure, an optional task and reporting views.
 
-## Phase 1: Working batch pipeline
+Execution results and remaining limitations belong in `VALIDATION.md`.
 
-- [x] Establish repository, scope, initial architecture and roadmap.
-- [ ] Download and explore the dataset; record 10 development files.
-- [ ] Configure the Snowflake warehouse, database and schemas.
-- [ ] Create the internal stage and JSON file format.
-- [ ] Load raw payloads with file metadata.
-- [ ] Transform matches, players, deliveries and officials.
-- [ ] Validate source-to-clean counts, keys and run totals.
-- [ ] Build and validate dimensions and facts.
+Possible future extensions, outside this version:
 
-## Phase 2: Reliable incremental automation
+- Automate source acquisition and event notifications using external storage and Snowpipe.
+- Replace full refresh with match-level incremental publication when data volume warrants it.
+- Add atomic reporting publication and concurrency controls for production use.
+- Resolve historical player/venue aliases and broaden the test dataset.
+- Add official scorecard reconciliation and batter dismissal-based averages.
 
-- [ ] Define and test revised-file and duplicate handling.
-- [ ] Implement procedures and incremental transformations.
-- [ ] Configure streams, tasks and task dependencies.
-- [ ] Demonstrate safe reruns and new-file processing.
-- [ ] Configure Azure storage, external stage and Snowpipe.
-- [ ] Implement failure handling and pipeline monitoring.
-- [ ] Demonstrate the complete automated path after file arrival.
-
-## Phase 3: Analytics and portfolio evidence
-
-- [ ] Define metrics and publish business queries.
-- [ ] Build and validate a dashboard.
-- [ ] Publish verified screenshots and execution evidence.
-- [ ] Update the architecture diagram to match deployed objects.
-- [ ] Verify setup instructions from a clean environment where feasible.
-- [ ] Document limitations, costs and lessons learned.
-- [ ] Prepare project-based interview explanations.
-
-Maintain documentation and commit working SQL throughout all phases. Do not mark a milestone complete based only on writing its script.
+These are extensions, not implemented features.

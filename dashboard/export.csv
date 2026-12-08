@@ -1,0 +1,2832 @@
+SECTION,DATA
+overview,"{
+  ""BOWLER_WICKETS"": 150,
+  ""CLEAN_DELIVERIES"": 5448,
+  ""CLEAN_MATCHES"": 10,
+  ""DELIVERIES"": 5448,
+  ""DISMISSALS"": 156,
+  ""EXPORTED_AT"": ""2026-12-08 10:50:20.600 -0800"",
+  ""FIRST_DATE"": ""2023-10-12"",
+  ""LAST_DATE"": ""2023-10-21"",
+  ""LEGAL_BALLS"": 5290,
+  ""MATCHES"": 10,
+  ""PLAYERS"": 117,
+  ""RAW_VERSIONS"": 10,
+  ""RUNS"": 4880,
+  ""TEAMS"": 10,
+  ""VENUES"": 7
+}"
+batting,"{
+  ""BALLS_FACED"": 128,
+  ""FOURS"": 11,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Q de Kock"",
+  ""PLAYER_REGISTRY_ID"": ""372455c4"",
+  ""RUNS"": 129,
+  ""SIXES"": 5,
+  ""STRIKE_RATE"": 100.78
+}"
+batting,"{
+  ""BALLS_FACED"": 86,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""T Bavuma"",
+  ""PLAYER_REGISTRY_ID"": ""9ffd1ac1"",
+  ""RUNS"": 51,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 59.3
+}"
+batting,"{
+  ""BALLS_FACED"": 37,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""HE van der Dussen"",
+  ""PLAYER_REGISTRY_ID"": ""9948e262"",
+  ""RUNS"": 30,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 81.08
+}"
+batting,"{
+  ""BALLS_FACED"": 47,
+  ""FOURS"": 7,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""AK Markram"",
+  ""PLAYER_REGISTRY_ID"": ""6a26221c"",
+  ""RUNS"": 57,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 121.28
+}"
+batting,"{
+  ""BALLS_FACED"": 55,
+  ""FOURS"": 7,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""H Klaasen"",
+  ""PLAYER_REGISTRY_ID"": ""235c2bb6"",
+  ""RUNS"": 57,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 103.64
+}"
+batting,"{
+  ""BALLS_FACED"": 65,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""DA Miller"",
+  ""PLAYER_REGISTRY_ID"": ""d67d5f00"",
+  ""RUNS"": 60,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 92.31
+}"
+batting,"{
+  ""BALLS_FACED"": 7,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""K Rabada"",
+  ""PLAYER_REGISTRY_ID"": ""e62dd25d"",
+  ""RUNS"": 9,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 128.57
+}"
+batting,"{
+  ""BALLS_FACED"": 39,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""KA Maharaj"",
+  ""PLAYER_REGISTRY_ID"": ""0b60eb09"",
+  ""RUNS"": 40,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 102.56
+}"
+batting,"{
+  ""BALLS_FACED"": 157,
+  ""FOURS"": 16,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""DA Warner"",
+  ""PLAYER_REGISTRY_ID"": ""dcce6f09"",
+  ""RUNS"": 187,
+  ""SIXES"": 10,
+  ""STRIKE_RATE"": 119.11
+}"
+batting,"{
+  ""BALLS_FACED"": 30,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""SPD Smith"",
+  ""PLAYER_REGISTRY_ID"": ""30a45b23"",
+  ""RUNS"": 26,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 86.67
+}"
+batting,"{
+  ""BALLS_FACED"": 54,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""MA Starc"",
+  ""PLAYER_REGISTRY_ID"": ""3fb19989"",
+  ""RUNS"": 29,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 53.7
+}"
+batting,"{
+  ""BALLS_FACED"": 29,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""PJ Cummins"",
+  ""PLAYER_REGISTRY_ID"": ""ded9240e"",
+  ""RUNS"": 28,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 96.55
+}"
+batting,"{
+  ""BALLS_FACED"": 3,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""JR Hazlewood"",
+  ""PLAYER_REGISTRY_ID"": ""03806cf8"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 66.67
+}"
+batting,"{
+  ""BALLS_FACED"": 83,
+  ""FOURS"": 7,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Liton Das"",
+  ""PLAYER_REGISTRY_ID"": ""0404d43c"",
+  ""RUNS"": 66,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 79.52
+}"
+batting,"{
+  ""BALLS_FACED"": 25,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Nazmul Hossain Shanto"",
+  ""PLAYER_REGISTRY_ID"": ""1274d7ab"",
+  ""RUNS"": 15,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 60
+}"
+batting,"{
+  ""BALLS_FACED"": 51,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""Shakib Al Hasan"",
+  ""PLAYER_REGISTRY_ID"": ""7dc35884"",
+  ""RUNS"": 40,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 78.43
+}"
+batting,"{
+  ""BALLS_FACED"": 60,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Towhid Hridoy"",
+  ""PLAYER_REGISTRY_ID"": ""9e52a414"",
+  ""RUNS"": 29,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 48.33
+}"
+batting,"{
+  ""BALLS_FACED"": 59,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mehedi Hasan Miraz"",
+  ""PLAYER_REGISTRY_ID"": ""c58b0108"",
+  ""RUNS"": 33,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 55.93
+}"
+batting,"{
+  ""BALLS_FACED"": 19,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""Taskin Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""ef18b66e"",
+  ""RUNS"": 17,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 89.47
+}"
+batting,"{
+  ""BALLS_FACED"": 77,
+  ""FOURS"": 6,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""DP Conway"",
+  ""PLAYER_REGISTRY_ID"": ""df5a6881"",
+  ""RUNS"": 65,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 84.42
+}"
+batting,"{
+  ""BALLS_FACED"": 107,
+  ""FOURS"": 8,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""KS Williamson"",
+  ""PLAYER_REGISTRY_ID"": ""d027ba9f"",
+  ""RUNS"": 78,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 72.9
+}"
+batting,"{
+  ""BALLS_FACED"": 91,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""GD Phillips"",
+  ""PLAYER_REGISTRY_ID"": ""9a46c4e5"",
+  ""RUNS"": 87,
+  ""SIXES"": 5,
+  ""STRIKE_RATE"": 95.6
+}"
+batting,"{
+  ""BALLS_FACED"": 109,
+  ""FOURS"": 12,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mohammad Rizwan"",
+  ""PLAYER_REGISTRY_ID"": ""2f26ac1a"",
+  ""RUNS"": 95,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 87.16
+}"
+batting,"{
+  ""BALLS_FACED"": 41,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Saud Shakeel"",
+  ""PLAYER_REGISTRY_ID"": ""d07c1b2f"",
+  ""RUNS"": 36,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 87.8
+}"
+batting,"{
+  ""BALLS_FACED"": 66,
+  ""FOURS"": 9,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Shubman Gill"",
+  ""PLAYER_REGISTRY_ID"": ""b4b99816"",
+  ""RUNS"": 69,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 104.55
+}"
+batting,"{
+  ""BALLS_FACED"": 63,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Ibrahim Zadran"",
+  ""PLAYER_REGISTRY_ID"": ""d4550956"",
+  ""RUNS"": 42,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 66.67
+}"
+batting,"{
+  ""BALLS_FACED"": 6,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""D Madushanka"",
+  ""PLAYER_REGISTRY_ID"": ""de7d833e"",
+  ""RUNS"": 0,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 0
+}"
+batting,"{
+  ""BALLS_FACED"": 56,
+  ""FOURS"": 6,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""CN Ackermann"",
+  ""PLAYER_REGISTRY_ID"": ""e734d090"",
+  ""RUNS"": 41,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 73.21
+}"
+batting,"{
+  ""BALLS_FACED"": 6,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Shoriful Islam"",
+  ""PLAYER_REGISTRY_ID"": ""bb34fd31"",
+  ""RUNS"": 9,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 150
+}"
+batting,"{
+  ""BALLS_FACED"": 72,
+  ""FOURS"": 9,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""JP Inglis"",
+  ""PLAYER_REGISTRY_ID"": ""989889ff"",
+  ""RUNS"": 76,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 105.56
+}"
+batting,"{
+  ""BALLS_FACED"": 17,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""A Zampa"",
+  ""PLAYER_REGISTRY_ID"": ""14f96089"",
+  ""RUNS"": 12,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 70.59
+}"
+batting,"{
+  ""BALLS_FACED"": 5,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""Shadab Khan"",
+  ""PLAYER_REGISTRY_ID"": ""9de62878"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 40
+}"
+batting,"{
+  ""BALLS_FACED"": 24,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mohammad Nabi"",
+  ""PLAYER_REGISTRY_ID"": ""62af8546"",
+  ""RUNS"": 16,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 66.67
+}"
+batting,"{
+  ""BALLS_FACED"": 102,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""LV van Beek"",
+  ""PLAYER_REGISTRY_ID"": ""782fb776"",
+  ""RUNS"": 69,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 67.65
+}"
+batting,"{
+  ""BALLS_FACED"": 119,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""SA Engelbrecht"",
+  ""PLAYER_REGISTRY_ID"": ""81a0e294"",
+  ""RUNS"": 89,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 74.79
+}"
+batting,"{
+  ""BALLS_FACED"": 17,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mustafizur Rahman"",
+  ""PLAYER_REGISTRY_ID"": ""0a8fce53"",
+  ""RUNS"": 5,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 29.41
+}"
+batting,"{
+  ""BALLS_FACED"": 54,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""R Ravindra"",
+  ""PLAYER_REGISTRY_ID"": ""ba5e1069"",
+  ""RUNS"": 41,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 75.93
+}"
+batting,"{
+  ""BALLS_FACED"": 74,
+  ""FOURS"": 6,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""DJ Mitchell"",
+  ""PLAYER_REGISTRY_ID"": ""eade4650"",
+  ""RUNS"": 90,
+  ""SIXES"": 4,
+  ""STRIKE_RATE"": 121.62
+}"
+batting,"{
+  ""BALLS_FACED"": 7,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Haris Rauf"",
+  ""PLAYER_REGISTRY_ID"": ""24bb1c2f"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 28.57
+}"
+batting,"{
+  ""BALLS_FACED"": 87,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""SS Iyer"",
+  ""PLAYER_REGISTRY_ID"": ""85ec8e33"",
+  ""RUNS"": 72,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 82.76
+}"
+batting,"{
+  ""BALLS_FACED"": 78,
+  ""FOURS"": 8,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Rahmanullah Gurbaz"",
+  ""PLAYER_REGISTRY_ID"": ""0bacade8"",
+  ""RUNS"": 91,
+  ""SIXES"": 5,
+  ""STRIKE_RATE"": 116.67
+}"
+batting,"{
+  ""BALLS_FACED"": 19,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mujeeb Ur Rahman"",
+  ""PLAYER_REGISTRY_ID"": ""7d92277a"",
+  ""RUNS"": 32,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 168.42
+}"
+batting,"{
+  ""BALLS_FACED"": 39,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""GJ Maxwell"",
+  ""PLAYER_REGISTRY_ID"": ""b681e71e"",
+  ""RUNS"": 34,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 87.18
+}"
+batting,"{
+  ""BALLS_FACED"": 60,
+  ""FOURS"": 9,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Tanzid Hasan"",
+  ""PLAYER_REGISTRY_ID"": ""80fe764d"",
+  ""RUNS"": 67,
+  ""SIXES"": 3,
+  ""STRIKE_RATE"": 111.67
+}"
+batting,"{
+  ""BALLS_FACED"": 27,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Hasan Ali"",
+  ""PLAYER_REGISTRY_ID"": ""2911de16"",
+  ""RUNS"": 20,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 74.07
+}"
+batting,"{
+  ""BALLS_FACED"": 35,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Rashid Khan"",
+  ""PLAYER_REGISTRY_ID"": ""5f547c8b"",
+  ""RUNS"": 31,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 88.57
+}"
+batting,"{
+  ""BALLS_FACED"": 13,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""AU Rashid"",
+  ""PLAYER_REGISTRY_ID"": ""249d60c9"",
+  ""RUNS"": 20,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 153.85
+}"
+batting,"{
+  ""BALLS_FACED"": 7,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""RJW Topley"",
+  ""PLAYER_REGISTRY_ID"": ""8db7f47f"",
+  ""RUNS"": 15,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 214.29
+}"
+batting,"{
+  ""BALLS_FACED"": 50,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""DM de Silva"",
+  ""PLAYER_REGISTRY_ID"": ""7d608e12"",
+  ""RUNS"": 37,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 74
+}"
+batting,"{
+  ""BALLS_FACED"": 63,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""KL Rahul"",
+  ""PLAYER_REGISTRY_ID"": ""b17e2f24"",
+  ""RUNS"": 53,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 84.13
+}"
+batting,"{
+  ""BALLS_FACED"": 24,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Iftikhar Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""29e253dd"",
+  ""RUNS"": 30,
+  ""SIXES"": 3,
+  ""STRIKE_RATE"": 125
+}"
+batting,"{
+  ""BALLS_FACED"": 56,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Azmatullah Omarzai"",
+  ""PLAYER_REGISTRY_ID"": ""8f6dd463"",
+  ""RUNS"": 46,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 82.14
+}"
+batting,"{
+  ""BALLS_FACED"": 17,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""JE Root"",
+  ""PLAYER_REGISTRY_ID"": ""a343262c"",
+  ""RUNS"": 11,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 64.71
+}"
+batting,"{
+  ""BALLS_FACED"": 11,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""C Karunaratne"",
+  ""PLAYER_REGISTRY_ID"": ""fb3e0d39"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 18.18
+}"
+batting,"{
+  ""BALLS_FACED"": 85,
+  ""FOURS"": 10,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Abdullah Shafique"",
+  ""PLAYER_REGISTRY_ID"": ""fc2fffb5"",
+  ""RUNS"": 84,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 98.82
+}"
+batting,"{
+  ""BALLS_FACED"": 23,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""SM Curran"",
+  ""PLAYER_REGISTRY_ID"": ""e94915e6"",
+  ""RUNS"": 10,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 43.48
+}"
+batting,"{
+  ""BALLS_FACED"": 74,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""TWM Latham"",
+  ""PLAYER_REGISTRY_ID"": ""e824e6ee"",
+  ""RUNS"": 68,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 91.89
+}"
+batting,"{
+  ""BALLS_FACED"": 87,
+  ""FOURS"": 6,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Ikram Alikhil"",
+  ""PLAYER_REGISTRY_ID"": ""f67c958d"",
+  ""RUNS"": 77,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 88.51
+}"
+batting,"{
+  ""BALLS_FACED"": 174,
+  ""FOURS"": 19,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""MR Marsh"",
+  ""PLAYER_REGISTRY_ID"": ""3d8feaf8"",
+  ""RUNS"": 180,
+  ""SIXES"": 9,
+  ""STRIKE_RATE"": 103.45
+}"
+batting,"{
+  ""BALLS_FACED"": 121,
+  ""FOURS"": 7,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mushfiqur Rahim"",
+  ""PLAYER_REGISTRY_ID"": ""a94e08ea"",
+  ""RUNS"": 104,
+  ""SIXES"": 3,
+  ""STRIKE_RATE"": 85.95
+}"
+batting,"{
+  ""BALLS_FACED"": 103,
+  ""FOURS"": 13,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""RG Sharma"",
+  ""PLAYER_REGISTRY_ID"": ""740742ef"",
+  ""RUNS"": 134,
+  ""SIXES"": 8,
+  ""STRIKE_RATE"": 130.1
+}"
+batting,"{
+  ""BALLS_FACED"": 61,
+  ""FOURS"": 7,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""HC Brook"",
+  ""PLAYER_REGISTRY_ID"": ""4ae1755b"",
+  ""RUNS"": 66,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 108.2
+}"
+batting,"{
+  ""BALLS_FACED"": 18,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""JC Buttler"",
+  ""PLAYER_REGISTRY_ID"": ""99b75528"",
+  ""RUNS"": 9,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 50
+}"
+batting,"{
+  ""BALLS_FACED"": 9,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""DN Wellalage"",
+  ""PLAYER_REGISTRY_ID"": ""736123bb"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 22.22
+}"
+batting,"{
+  ""BALLS_FACED"": 5,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""PA van Meekeren"",
+  ""PLAYER_REGISTRY_ID"": ""4557dc54"",
+  ""RUNS"": 4,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 80
+}"
+batting,"{
+  ""BALLS_FACED"": 90,
+  ""FOURS"": 13,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""MDKJ Perera"",
+  ""PLAYER_REGISTRY_ID"": ""f21043a5"",
+  ""RUNS"": 83,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 92.22
+}"
+batting,"{
+  ""BALLS_FACED"": 38,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""MP Stoinis"",
+  ""PLAYER_REGISTRY_ID"": ""d9273ee7"",
+  ""RUNS"": 46,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 121.05
+}"
+batting,"{
+  ""BALLS_FACED"": 146,
+  ""FOURS"": 6,
+  ""MATCHES_BATTED"": 3,
+  ""PLAYER_NAME"": ""M Labuschagne"",
+  ""PLAYER_REGISTRY_ID"": ""fa433be6"",
+  ""RUNS"": 94,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 64.38
+}"
+batting,"{
+  ""BALLS_FACED"": 72,
+  ""FOURS"": 10,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Babar Azam"",
+  ""PLAYER_REGISTRY_ID"": ""8a75e999"",
+  ""RUNS"": 68,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 94.44
+}"
+batting,"{
+  ""BALLS_FACED"": 115,
+  ""FOURS"": 9,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""V Kohli"",
+  ""PLAYER_REGISTRY_ID"": ""ba607b88"",
+  ""RUNS"": 119,
+  ""SIXES"": 4,
+  ""STRIKE_RATE"": 103.48
+}"
+batting,"{
+  ""BALLS_FACED"": 70,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Rahmat Shah"",
+  ""PLAYER_REGISTRY_ID"": ""f9c29fcd"",
+  ""RUNS"": 39,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 55.71
+}"
+batting,"{
+  ""BALLS_FACED"": 6,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Fazalhaq Farooqi"",
+  ""PLAYER_REGISTRY_ID"": ""e9c7f0d0"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 33.33
+}"
+batting,"{
+  ""BALLS_FACED"": 4,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""JM Bairstow"",
+  ""PLAYER_REGISTRY_ID"": ""abb83e27"",
+  ""RUNS"": 2,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 50
+}"
+batting,"{
+  ""BALLS_FACED"": 5,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""M Theekshana"",
+  ""PLAYER_REGISTRY_ID"": ""f24c6701"",
+  ""RUNS"": 0,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 0
+}"
+batting,"{
+  ""BALLS_FACED"": 47,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""M Jansen"",
+  ""PLAYER_REGISTRY_ID"": ""81c36ee9"",
+  ""RUNS"": 35,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 74.47
+}"
+batting,"{
+  ""BALLS_FACED"": 65,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Hashmatullah Shahidi"",
+  ""PLAYER_REGISTRY_ID"": ""c2a46cb4"",
+  ""RUNS"": 22,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 33.85
+}"
+batting,"{
+  ""BALLS_FACED"": 109,
+  ""FOURS"": 16,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Imam-ul-Haq"",
+  ""PLAYER_REGISTRY_ID"": ""40c041ea"",
+  ""RUNS"": 106,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 97.25
+}"
+batting,"{
+  ""BALLS_FACED"": 18,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Shaheen Shah Afridi"",
+  ""PLAYER_REGISTRY_ID"": ""45a7e761"",
+  ""RUNS"": 12,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 66.67
+}"
+batting,"{
+  ""BALLS_FACED"": 39,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""DJ Malan"",
+  ""PLAYER_REGISTRY_ID"": ""ad9c32a2"",
+  ""RUNS"": 32,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 82.05
+}"
+batting,"{
+  ""BALLS_FACED"": 14,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""LS Livingstone"",
+  ""PLAYER_REGISTRY_ID"": ""50c6bc2b"",
+  ""RUNS"": 10,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 71.43
+}"
+batting,"{
+  ""BALLS_FACED"": 22,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""MA Wood"",
+  ""PLAYER_REGISTRY_ID"": ""8d92a2c3"",
+  ""RUNS"": 18,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 81.82
+}"
+batting,"{
+  ""BALLS_FACED"": 30,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""BKG Mendis"",
+  ""PLAYER_REGISTRY_ID"": ""5d1e7582"",
+  ""RUNS"": 20,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 66.67
+}"
+batting,"{
+  ""BALLS_FACED"": 105,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""KIC Asalanka"",
+  ""PLAYER_REGISTRY_ID"": ""732c038e"",
+  ""RUNS"": 69,
+  ""SIXES"": 2,
+  ""STRIKE_RATE"": 65.71
+}"
+batting,"{
+  ""BALLS_FACED"": 29,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Vikramjit Singh"",
+  ""PLAYER_REGISTRY_ID"": ""2a9eee66"",
+  ""RUNS"": 6,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 20.69
+}"
+batting,"{
+  ""BALLS_FACED"": 52,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""MP O'Dowd"",
+  ""PLAYER_REGISTRY_ID"": ""b699df47"",
+  ""RUNS"": 34,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 65.38
+}"
+batting,"{
+  ""BALLS_FACED"": 28,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""BFW de Leede"",
+  ""PLAYER_REGISTRY_ID"": ""fc4375ef"",
+  ""RUNS"": 8,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 28.57
+}"
+batting,"{
+  ""BALLS_FACED"": 15,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""A Dutt"",
+  ""PLAYER_REGISTRY_ID"": ""803dbf1d"",
+  ""RUNS"": 32,
+  ""SIXES"": 3,
+  ""STRIKE_RATE"": 213.33
+}"
+batting,"{
+  ""BALLS_FACED"": 18,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""Nasum Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""37654b75"",
+  ""RUNS"": 14,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 77.78
+}"
+batting,"{
+  ""BALLS_FACED"": 8,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""CBRLS Kumara"",
+  ""PLAYER_REGISTRY_ID"": ""4751caa3"",
+  ""RUNS"": 4,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 50
+}"
+batting,"{
+  ""BALLS_FACED"": 26,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""CR Woakes"",
+  ""PLAYER_REGISTRY_ID"": ""4c5d73db"",
+  ""RUNS"": 9,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 34.62
+}"
+batting,"{
+  ""BALLS_FACED"": 41,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""AT Nidamanuru"",
+  ""PLAYER_REGISTRY_ID"": ""a319edf8"",
+  ""RUNS"": 29,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 70.73
+}"
+batting,"{
+  ""BALLS_FACED"": 12,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""MS Chapman"",
+  ""PLAYER_REGISTRY_ID"": ""7fa12533"",
+  ""RUNS"": 25,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 208.33
+}"
+batting,"{
+  ""BALLS_FACED"": 119,
+  ""FOURS"": 17,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""P Nissanka"",
+  ""PLAYER_REGISTRY_ID"": ""8ee36b18"",
+  ""RUNS"": 115,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 96.64
+}"
+batting,"{
+  ""BALLS_FACED"": 23,
+  ""FOURS"": 2,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""G Coetzee"",
+  ""PLAYER_REGISTRY_ID"": ""3204c99f"",
+  ""RUNS"": 22,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 95.65
+}"
+batting,"{
+  ""BALLS_FACED"": 24,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""L Ngidi"",
+  ""PLAYER_REGISTRY_ID"": ""f834dcfc"",
+  ""RUNS"": 7,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 29.17
+}"
+batting,"{
+  ""BALLS_FACED"": 115,
+  ""FOURS"": 8,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""S Samarawickrama"",
+  ""PLAYER_REGISTRY_ID"": ""9ab2914d"",
+  ""RUNS"": 99,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 86.09
+}"
+batting,"{
+  ""BALLS_FACED"": 85,
+  ""FOURS"": 5,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mahmudullah"",
+  ""PLAYER_REGISTRY_ID"": ""bf1d7d3e"",
+  ""RUNS"": 87,
+  ""SIXES"": 5,
+  ""STRIKE_RATE"": 102.35
+}"
+batting,"{
+  ""BALLS_FACED"": 3,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""MADI Hemantha"",
+  ""PLAYER_REGISTRY_ID"": ""58431ca0"",
+  ""RUNS"": 4,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 133.33
+}"
+batting,"{
+  ""BALLS_FACED"": 7,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Naveen-ul-Haq"",
+  ""PLAYER_REGISTRY_ID"": ""c0c411cb"",
+  ""RUNS"": 5,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 71.43
+}"
+batting,"{
+  ""BALLS_FACED"": 5,
+  ""FOURS"": 1,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""MJ Santner"",
+  ""PLAYER_REGISTRY_ID"": ""e4a0deae"",
+  ""RUNS"": 7,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 140
+}"
+batting,"{
+  ""BALLS_FACED"": 64,
+  ""FOURS"": 4,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""WA Young"",
+  ""PLAYER_REGISTRY_ID"": ""8afe73e2"",
+  ""RUNS"": 54,
+  ""SIXES"": 3,
+  ""STRIKE_RATE"": 84.38
+}"
+batting,"{
+  ""BALLS_FACED"": 26,
+  ""FOURS"": 3,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""RE van der Merwe"",
+  ""PLAYER_REGISTRY_ID"": ""05c2ca46"",
+  ""RUNS"": 36,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 138.46
+}"
+batting,"{
+  ""BALLS_FACED"": 30,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""Mohammad Nawaz"",
+  ""PLAYER_REGISTRY_ID"": ""3086f7a4"",
+  ""RUNS"": 18,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 60
+}"
+batting,"{
+  ""BALLS_FACED"": 3,
+  ""FOURS"": 0,
+  ""MATCHES_BATTED"": 1,
+  ""PLAYER_NAME"": ""Usama Mir"",
+  ""PLAYER_REGISTRY_ID"": ""6dd8b88c"",
+  ""RUNS"": 0,
+  ""SIXES"": 0,
+  ""STRIKE_RATE"": 0
+}"
+batting,"{
+  ""BALLS_FACED"": 85,
+  ""FOURS"": 11,
+  ""MATCHES_BATTED"": 2,
+  ""PLAYER_NAME"": ""SA Edwards"",
+  ""PLAYER_REGISTRY_ID"": ""b59db04f"",
+  ""RUNS"": 94,
+  ""SIXES"": 1,
+  ""STRIKE_RATE"": 110.59
+}"
+bowling,"{
+  ""ECONOMY"": 5.960000000000000e+00,
+  ""LEGAL_BALLS"": 162,
+  ""MATCHES_BOWLED"": 3,
+  ""PLAYER_NAME"": ""MA Starc"",
+  ""PLAYER_REGISTRY_ID"": ""3fb19989"",
+  ""RUNS_CONCEDED"": 161,
+  ""WICKETS"": 5
+}"
+bowling,"{
+  ""ECONOMY"": 5.120000000000000e+00,
+  ""LEGAL_BALLS"": 156,
+  ""MATCHES_BOWLED"": 3,
+  ""PLAYER_NAME"": ""JR Hazlewood"",
+  ""PLAYER_REGISTRY_ID"": ""03806cf8"",
+  ""RUNS_CONCEDED"": 133,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 4.490000000000000e+00,
+  ""LEGAL_BALLS"": 147,
+  ""MATCHES_BOWLED"": 3,
+  ""PLAYER_NAME"": ""GJ Maxwell"",
+  ""PLAYER_REGISTRY_ID"": ""b681e71e"",
+  ""RUNS_CONCEDED"": 110,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 7.020000000000000e+00,
+  ""LEGAL_BALLS"": 141,
+  ""MATCHES_BOWLED"": 3,
+  ""PLAYER_NAME"": ""PJ Cummins"",
+  ""PLAYER_REGISTRY_ID"": ""ded9240e"",
+  ""RUNS_CONCEDED"": 165,
+  ""WICKETS"": 5
+}"
+bowling,"{
+  ""ECONOMY"": 6.070000000000000e+00,
+  ""LEGAL_BALLS"": 168,
+  ""MATCHES_BOWLED"": 3,
+  ""PLAYER_NAME"": ""A Zampa"",
+  ""PLAYER_REGISTRY_ID"": ""14f96089"",
+  ""RUNS_CONCEDED"": 170,
+  ""WICKETS"": 9
+}"
+bowling,"{
+  ""ECONOMY"": 6.000000000000000e+00,
+  ""LEGAL_BALLS"": 6,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""MR Marsh"",
+  ""PLAYER_REGISTRY_ID"": ""3d8feaf8"",
+  ""RUNS_CONCEDED"": 6,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 6.890000000000000e+00,
+  ""LEGAL_BALLS"": 54,
+  ""MATCHES_BOWLED"": 3,
+  ""PLAYER_NAME"": ""MP Stoinis"",
+  ""PLAYER_REGISTRY_ID"": ""d9273ee7"",
+  ""RUNS_CONCEDED"": 62,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 4.410000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""L Ngidi"",
+  ""PLAYER_REGISTRY_ID"": ""f834dcfc"",
+  ""RUNS_CONCEDED"": 75,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 5.400000000000000e+00,
+  ""LEGAL_BALLS"": 90,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""M Jansen"",
+  ""PLAYER_REGISTRY_ID"": ""81c36ee9"",
+  ""RUNS_CONCEDED"": 81,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 5.240000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""K Rabada"",
+  ""PLAYER_REGISTRY_ID"": ""e62dd25d"",
+  ""RUNS_CONCEDED"": 89,
+  ""WICKETS"": 5
+}"
+bowling,"{
+  ""ECONOMY"": 3.580000000000000e+00,
+  ""LEGAL_BALLS"": 114,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""KA Maharaj"",
+  ""PLAYER_REGISTRY_ID"": ""0b60eb09"",
+  ""RUNS_CONCEDED"": 68,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 4.850000000000000e+00,
+  ""LEGAL_BALLS"": 47,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""T Shamsi"",
+  ""PLAYER_REGISTRY_ID"": ""a03bba42"",
+  ""RUNS_CONCEDED"": 38,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 3.710000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""TA Boult"",
+  ""PLAYER_REGISTRY_ID"": ""a818c1be"",
+  ""RUNS_CONCEDED"": 63,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 3.960000000000000e+00,
+  ""LEGAL_BALLS"": 106,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""MJ Santner"",
+  ""PLAYER_REGISTRY_ID"": ""e4a0deae"",
+  ""RUNS_CONCEDED"": 70,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 5.920000000000000e+00,
+  ""LEGAL_BALLS"": 72,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""R Ravindra"",
+  ""PLAYER_REGISTRY_ID"": ""ba5e1069"",
+  ""RUNS_CONCEDED"": 71,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 5.000000000000000e+00,
+  ""LEGAL_BALLS"": 78,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Mustafizur Rahman"",
+  ""PLAYER_REGISTRY_ID"": ""0a8fce53"",
+  ""RUNS_CONCEDED"": 65,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 5.400000000000000e+00,
+  ""LEGAL_BALLS"": 60,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Shakib Al Hasan"",
+  ""PLAYER_REGISTRY_ID"": ""7dc35884"",
+  ""RUNS_CONCEDED"": 54,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 3.530000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""JJ Bumrah"",
+  ""PLAYER_REGISTRY_ID"": ""462411b3"",
+  ""RUNS_CONCEDED"": 60,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 4.100000000000000e+00,
+  ""LEGAL_BALLS"": 120,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Kuldeep Yadav"",
+  ""PLAYER_REGISTRY_ID"": ""8d2c70ad"",
+  ""RUNS_CONCEDED"": 82,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 3.830000000000000e+00,
+  ""LEGAL_BALLS"": 119,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""RA Jadeja"",
+  ""PLAYER_REGISTRY_ID"": ""fe93fd9d"",
+  ""RUNS_CONCEDED"": 76,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 9.000000000000000e+00,
+  ""LEGAL_BALLS"": 84,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Haris Rauf"",
+  ""PLAYER_REGISTRY_ID"": ""24bb1c2f"",
+  ""RUNS_CONCEDED"": 126,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 1.150000000000000e+01,
+  ""LEGAL_BALLS"": 24,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""SM Curran"",
+  ""PLAYER_REGISTRY_ID"": ""e94915e6"",
+  ""RUNS_CONCEDED"": 46,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 4.100000000000000e+00,
+  ""LEGAL_BALLS"": 117,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Rashid Khan"",
+  ""PLAYER_REGISTRY_ID"": ""5f547c8b"",
+  ""RUNS_CONCEDED"": 80,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 7.130000000000000e+00,
+  ""LEGAL_BALLS"": 48,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""G Coetzee"",
+  ""PLAYER_REGISTRY_ID"": ""3204c99f"",
+  ""RUNS_CONCEDED"": 57,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 4.650000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""PA van Meekeren"",
+  ""PLAYER_REGISTRY_ID"": ""4557dc54"",
+  ""RUNS_CONCEDED"": 79,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 5.530000000000000e+00,
+  ""LEGAL_BALLS"": 114,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Mehedi Hasan Miraz"",
+  ""PLAYER_REGISTRY_ID"": ""c58b0108"",
+  ""RUNS_CONCEDED"": 105,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 4.630000000000000e+00,
+  ""LEGAL_BALLS"": 48,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Iftikhar Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""29e253dd"",
+  ""RUNS_CONCEDED"": 37,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 5.910000000000000e+00,
+  ""LEGAL_BALLS"": 66,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""BFW de Leede"",
+  ""PLAYER_REGISTRY_ID"": ""fc4375ef"",
+  ""RUNS_CONCEDED"": 65,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 5.200000000000000e+00,
+  ""LEGAL_BALLS"": 30,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""GD Phillips"",
+  ""PLAYER_REGISTRY_ID"": ""9a46c4e5"",
+  ""RUNS_CONCEDED"": 26,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 4.200000000000000e+00,
+  ""LEGAL_BALLS"": 60,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""AU Rashid"",
+  ""PLAYER_REGISTRY_ID"": ""249d60c9"",
+  ""RUNS_CONCEDED"": 42,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 3.300000000000000e+00,
+  ""LEGAL_BALLS"": 60,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""LS Livingstone"",
+  ""PLAYER_REGISTRY_ID"": ""50c6bc2b"",
+  ""RUNS_CONCEDED"": 33,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 6.360000000000000e+00,
+  ""LEGAL_BALLS"": 84,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Fazalhaq Farooqi"",
+  ""PLAYER_REGISTRY_ID"": ""e9c7f0d0"",
+  ""RUNS_CONCEDED"": 89,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 4.000000000000000e+00,
+  ""LEGAL_BALLS"": 3,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""V Kohli"",
+  ""PLAYER_REGISTRY_ID"": ""ba607b88"",
+  ""RUNS_CONCEDED"": 2,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 5.560000000000000e+00,
+  ""LEGAL_BALLS"": 54,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""CAK Rajitha"",
+  ""PLAYER_REGISTRY_ID"": ""8012d0b8"",
+  ""RUNS_CONCEDED"": 50,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 9.109999999999999e+00,
+  ""LEGAL_BALLS"": 54,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Usama Mir"",
+  ""PLAYER_REGISTRY_ID"": ""6dd8b88c"",
+  ""RUNS_CONCEDED"": 82,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 6.130000000000000e+00,
+  ""LEGAL_BALLS"": 95,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Shoriful Islam"",
+  ""PLAYER_REGISTRY_ID"": ""bb34fd31"",
+  ""RUNS_CONCEDED"": 97,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 5.400000000000000e+00,
+  ""LEGAL_BALLS"": 120,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Mujeeb Ur Rahman"",
+  ""PLAYER_REGISTRY_ID"": ""7d92277a"",
+  ""RUNS_CONCEDED"": 108,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 4.070000000000000e+00,
+  ""LEGAL_BALLS"": 84,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Mohammad Nabi"",
+  ""PLAYER_REGISTRY_ID"": ""62af8546"",
+  ""RUNS_CONCEDED"": 57,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 4.000000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""LH Ferguson"",
+  ""PLAYER_REGISTRY_ID"": ""2f9d0389"",
+  ""RUNS_CONCEDED"": 68,
+  ""WICKETS"": 6
+}"
+bowling,"{
+  ""ECONOMY"": 6.320000000000000e+00,
+  ""LEGAL_BALLS"": 57,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Nasum Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""37654b75"",
+  ""RUNS_CONCEDED"": 60,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 6.000000000000000e+00,
+  ""LEGAL_BALLS"": 6,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Mahmudullah"",
+  ""PLAYER_REGISTRY_ID"": ""bf1d7d3e"",
+  ""RUNS_CONCEDED"": 6,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 6.500000000000000e+00,
+  ""LEGAL_BALLS"": 84,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Hasan Ali"",
+  ""PLAYER_REGISTRY_ID"": ""2911de16"",
+  ""RUNS_CONCEDED"": 91,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 6.210000000000000e+00,
+  ""LEGAL_BALLS"": 113,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""LV van Beek"",
+  ""PLAYER_REGISTRY_ID"": ""782fb776"",
+  ""RUNS_CONCEDED"": 117,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 8.130000000000001e+00,
+  ""LEGAL_BALLS"": 48,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Hasan Mahmud"",
+  ""PLAYER_REGISTRY_ID"": ""80ad39ac"",
+  ""RUNS_CONCEDED"": 65,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 5.250000000000000e+00,
+  ""LEGAL_BALLS"": 48,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""MADI Hemantha"",
+  ""PLAYER_REGISTRY_ID"": ""58431ca0"",
+  ""RUNS_CONCEDED"": 42,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 1.100000000000000e+01,
+  ""LEGAL_BALLS"": 6,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""DJ Mitchell"",
+  ""PLAYER_REGISTRY_ID"": ""eade4650"",
+  ""RUNS_CONCEDED"": 11,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 5.890000000000000e+00,
+  ""LEGAL_BALLS"": 53,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""RJW Topley"",
+  ""PLAYER_REGISTRY_ID"": ""8db7f47f"",
+  ""RUNS_CONCEDED"": 52,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 6.570000000000000e+00,
+  ""LEGAL_BALLS"": 84,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Naveen-ul-Haq"",
+  ""PLAYER_REGISTRY_ID"": ""c0c411cb"",
+  ""RUNS_CONCEDED"": 92,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 4.850000000000000e+00,
+  ""LEGAL_BALLS"": 68,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""CN Ackermann"",
+  ""PLAYER_REGISTRY_ID"": ""e734d090"",
+  ""RUNS_CONCEDED"": 55,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 7.750000000000000e+00,
+  ""LEGAL_BALLS"": 24,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Shadab Khan"",
+  ""PLAYER_REGISTRY_ID"": ""9de62878"",
+  ""RUNS_CONCEDED"": 31,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 5.810000000000000e+00,
+  ""LEGAL_BALLS"": 93,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Mohammad Nawaz"",
+  ""PLAYER_REGISTRY_ID"": ""3086f7a4"",
+  ""RUNS_CONCEDED"": 90,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 7.000000000000000e+00,
+  ""LEGAL_BALLS"": 48,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""Taskin Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""ef18b66e"",
+  ""RUNS_CONCEDED"": 56,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 5.630000000000000e+00,
+  ""LEGAL_BALLS"": 96,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Shaheen Shah Afridi"",
+  ""PLAYER_REGISTRY_ID"": ""45a7e761"",
+  ""RUNS_CONCEDED"": 90,
+  ""WICKETS"": 7
+}"
+bowling,"{
+  ""ECONOMY"": 1.025000000000000e+01,
+  ""LEGAL_BALLS"": 24,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""CR Woakes"",
+  ""PLAYER_REGISTRY_ID"": ""4c5d73db"",
+  ""RUNS_CONCEDED"": 41,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 6.450000000000000e+00,
+  ""LEGAL_BALLS"": 66,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""SN Thakur"",
+  ""PLAYER_REGISTRY_ID"": ""1abb78f8"",
+  ""RUNS_CONCEDED"": 71,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 1.175000000000000e+01,
+  ""LEGAL_BALLS"": 24,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""CBRLS Kumara"",
+  ""PLAYER_REGISTRY_ID"": ""4751caa3"",
+  ""RUNS_CONCEDED"": 47,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 3.710000000000000e+00,
+  ""LEGAL_BALLS"": 42,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""DM de Silva"",
+  ""PLAYER_REGISTRY_ID"": ""7d608e12"",
+  ""RUNS_CONCEDED"": 26,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 6.110000000000000e+00,
+  ""LEGAL_BALLS"": 108,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Mohammed Siraj"",
+  ""PLAYER_REGISTRY_ID"": ""2f49c897"",
+  ""RUNS_CONCEDED"": 110,
+  ""WICKETS"": 4
+}"
+bowling,"{
+  ""ECONOMY"": 5.560000000000000e+00,
+  ""LEGAL_BALLS"": 54,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""MA Wood"",
+  ""PLAYER_REGISTRY_ID"": ""8d92a2c3"",
+  ""RUNS_CONCEDED"": 50,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 4.750000000000000e+00,
+  ""LEGAL_BALLS"": 24,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""JE Root"",
+  ""PLAYER_REGISTRY_ID"": ""a343262c"",
+  ""RUNS_CONCEDED"": 19,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 6.460000000000000e+00,
+  ""LEGAL_BALLS"": 39,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""HH Pandya"",
+  ""PLAYER_REGISTRY_ID"": ""dbe50b21"",
+  ""RUNS_CONCEDED"": 42,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 5.470000000000000e+00,
+  ""LEGAL_BALLS"": 102,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""M Theekshana"",
+  ""PLAYER_REGISTRY_ID"": ""f24c6701"",
+  ""RUNS_CONCEDED"": 93,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 5.680000000000000e+00,
+  ""LEGAL_BALLS"": 56,
+  ""MATCHES_BOWLED"": 1,
+  ""PLAYER_NAME"": ""DN Wellalage"",
+  ""PLAYER_REGISTRY_ID"": ""736123bb"",
+  ""RUNS_CONCEDED"": 53,
+  ""WICKETS"": 1
+}"
+bowling,"{
+  ""ECONOMY"": 6.080000000000000e+00,
+  ""LEGAL_BALLS"": 72,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""C Karunaratne"",
+  ""PLAYER_REGISTRY_ID"": ""fb3e0d39"",
+  ""RUNS_CONCEDED"": 73,
+  ""WICKETS"": 0
+}"
+bowling,"{
+  ""ECONOMY"": 4.200000000000000e+00,
+  ""LEGAL_BALLS"": 90,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""A Dutt"",
+  ""PLAYER_REGISTRY_ID"": ""803dbf1d"",
+  ""RUNS_CONCEDED"": 63,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 4.930000000000000e+00,
+  ""LEGAL_BALLS"": 90,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""MJ Henry"",
+  ""PLAYER_REGISTRY_ID"": ""e84ac20c"",
+  ""RUNS_CONCEDED"": 74,
+  ""WICKETS"": 3
+}"
+bowling,"{
+  ""ECONOMY"": 7.670000000000000e+00,
+  ""LEGAL_BALLS"": 54,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""Azmatullah Omarzai"",
+  ""PLAYER_REGISTRY_ID"": ""8f6dd463"",
+  ""RUNS_CONCEDED"": 69,
+  ""WICKETS"": 2
+}"
+bowling,"{
+  ""ECONOMY"": 4.660000000000000e+00,
+  ""LEGAL_BALLS"": 112,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""D Madushanka"",
+  ""PLAYER_REGISTRY_ID"": ""de7d833e"",
+  ""RUNS_CONCEDED"": 87,
+  ""WICKETS"": 7
+}"
+bowling,"{
+  ""ECONOMY"": 4.220000000000000e+00,
+  ""LEGAL_BALLS"": 108,
+  ""MATCHES_BOWLED"": 2,
+  ""PLAYER_NAME"": ""RE van der Merwe"",
+  ""PLAYER_REGISTRY_ID"": ""05c2ca46"",
+  ""RUNS_CONCEDED"": 76,
+  ""WICKETS"": 2
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""South Africa"",
+  ""WINS"": 1,
+  ""WIN_PERCENTAGE"": 50
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""Bangladesh"",
+  ""WINS"": 0,
+  ""WIN_PERCENTAGE"": 0
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""Pakistan"",
+  ""WINS"": 0,
+  ""WIN_PERCENTAGE"": 0
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""Afghanistan"",
+  ""WINS"": 1,
+  ""WIN_PERCENTAGE"": 50
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""Sri Lanka"",
+  ""WINS"": 1,
+  ""WIN_PERCENTAGE"": 50
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""Netherlands"",
+  ""WINS"": 1,
+  ""WIN_PERCENTAGE"": 50
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""New Zealand"",
+  ""WINS"": 2,
+  ""WIN_PERCENTAGE"": 100
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 3,
+  ""MATCHES_PLAYED"": 3,
+  ""TEAM_NAME"": ""Australia"",
+  ""WINS"": 2,
+  ""WIN_PERCENTAGE"": 66.67
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 2,
+  ""MATCHES_PLAYED"": 2,
+  ""TEAM_NAME"": ""India"",
+  ""WINS"": 2,
+  ""WIN_PERCENTAGE"": 100
+}"
+teams,"{
+  ""DECIDED_MATCHES"": 1,
+  ""MATCHES_PLAYED"": 1,
+  ""TEAM_NAME"": ""England"",
+  ""WINS"": 0,
+  ""WIN_PERCENTAGE"": 0
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 239.5,
+  ""CITY"": ""Lucknow"",
+  ""INNINGS_RECORDED"": 6,
+  ""VENUE_NAME"": ""Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow""
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 230,
+  ""CITY"": ""Chennai"",
+  ""INNINGS_RECORDED"": 4,
+  ""VENUE_NAME"": ""MA Chidambaram Stadium, Chepauk, Chennai""
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 191.5,
+  ""CITY"": ""Ahmedabad"",
+  ""INNINGS_RECORDED"": 2,
+  ""VENUE_NAME"": ""Narendra Modi Stadium, Ahmedabad""
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 249.5,
+  ""CITY"": ""Delhi"",
+  ""INNINGS_RECORDED"": 2,
+  ""VENUE_NAME"": ""Arun Jaitley Stadium, Delhi""
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 258.5,
+  ""CITY"": ""Pune"",
+  ""INNINGS_RECORDED"": 2,
+  ""VENUE_NAME"": ""Maharashtra Cricket Association Stadium, Pune""
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 336,
+  ""CITY"": ""Bengaluru"",
+  ""INNINGS_RECORDED"": 2,
+  ""VENUE_NAME"": ""M Chinnaswamy Stadium, Bengaluru""
+}"
+venues,"{
+  ""AVERAGE_INNINGS_RUNS"": 226,
+  ""CITY"": ""Dharamsala"",
+  ""INNINGS_RECORDED"": 2,
+  ""VENUE_NAME"": ""Himachal Pradesh Cricket Association Stadium, Dharamsala""
+}"
+toss,"{
+  ""DECIDED_MATCHES"": 7,
+  ""TOSS_DECISION"": ""field"",
+  ""TOSS_WINNER_MATCH_WINS"": 2,
+  ""WIN_PERCENTAGE"": 28.57
+}"
+toss,"{
+  ""DECIDED_MATCHES"": 3,
+  ""TOSS_DECISION"": ""bat"",
+  ""TOSS_WINNER_MATCH_WINS"": 0,
+  ""WIN_PERCENTAGE"": 0
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MA Starc"",
+  ""PLAYER_REGISTRY_ID"": ""3fb19989"",
+  ""RUNS"": 29,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""PJ Cummins"",
+  ""PLAYER_REGISTRY_ID"": ""ded9240e"",
+  ""RUNS"": 28,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""A Zampa"",
+  ""PLAYER_REGISTRY_ID"": ""14f96089"",
+  ""RUNS"": 12,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""T Bavuma"",
+  ""PLAYER_REGISTRY_ID"": ""9ffd1ac1"",
+  ""RUNS"": 51,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""AK Markram"",
+  ""PLAYER_REGISTRY_ID"": ""6a26221c"",
+  ""RUNS"": 57,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""H Klaasen"",
+  ""PLAYER_REGISTRY_ID"": ""235c2bb6"",
+  ""RUNS"": 57,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DA Miller"",
+  ""PLAYER_REGISTRY_ID"": ""d67d5f00"",
+  ""RUNS"": 60,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""M Jansen"",
+  ""PLAYER_REGISTRY_ID"": ""81c36ee9"",
+  ""RUNS"": 35,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""K Rabada"",
+  ""PLAYER_REGISTRY_ID"": ""e62dd25d"",
+  ""RUNS"": 9,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MR Marsh"",
+  ""PLAYER_REGISTRY_ID"": ""3d8feaf8"",
+  ""RUNS"": 180,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DA Warner"",
+  ""PLAYER_REGISTRY_ID"": ""dcce6f09"",
+  ""RUNS"": 187,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DJ Mitchell"",
+  ""PLAYER_REGISTRY_ID"": ""eade4650"",
+  ""RUNS"": 90,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Towhid Hridoy"",
+  ""PLAYER_REGISTRY_ID"": ""9e52a414"",
+  ""RUNS"": 29,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Taskin Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""ef18b66e"",
+  ""RUNS"": 17,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Shoriful Islam"",
+  ""PLAYER_REGISTRY_ID"": ""bb34fd31"",
+  ""RUNS"": 9,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""R Ravindra"",
+  ""PLAYER_REGISTRY_ID"": ""ba5e1069"",
+  ""RUNS"": 41,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Babar Azam"",
+  ""PLAYER_REGISTRY_ID"": ""8a75e999"",
+  ""RUNS"": 68,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Shaheen Shah Afridi"",
+  ""PLAYER_REGISTRY_ID"": ""45a7e761"",
+  ""RUNS"": 12,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Ikram Alikhil"",
+  ""PLAYER_REGISTRY_ID"": ""f67c958d"",
+  ""RUNS"": 77,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DM de Silva"",
+  ""PLAYER_REGISTRY_ID"": ""7d608e12"",
+  ""RUNS"": 37,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""KA Maharaj"",
+  ""PLAYER_REGISTRY_ID"": ""0b60eb09"",
+  ""RUNS"": 40,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mushfiqur Rahim"",
+  ""PLAYER_REGISTRY_ID"": ""a94e08ea"",
+  ""RUNS"": 104,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mohammad Rizwan"",
+  ""PLAYER_REGISTRY_ID"": ""2f26ac1a"",
+  ""RUNS"": 95,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""SA Engelbrecht"",
+  ""PLAYER_REGISTRY_ID"": ""81a0e294"",
+  ""RUNS"": 89,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""D Madushanka"",
+  ""PLAYER_REGISTRY_ID"": ""de7d833e"",
+  ""RUNS"": 0,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Vikramjit Singh"",
+  ""PLAYER_REGISTRY_ID"": ""2a9eee66"",
+  ""RUNS"": 6,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""CN Ackermann"",
+  ""PLAYER_REGISTRY_ID"": ""e734d090"",
+  ""RUNS"": 41,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""JR Hazlewood"",
+  ""PLAYER_REGISTRY_ID"": ""03806cf8"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Q de Kock"",
+  ""PLAYER_REGISTRY_ID"": ""372455c4"",
+  ""RUNS"": 129,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DP Conway"",
+  ""PLAYER_REGISTRY_ID"": ""df5a6881"",
+  ""RUNS"": 65,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""S Samarawickrama"",
+  ""PLAYER_REGISTRY_ID"": ""9ab2914d"",
+  ""RUNS"": 99,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""RE van der Merwe"",
+  ""PLAYER_REGISTRY_ID"": ""05c2ca46"",
+  ""RUNS"": 36,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""GJ Maxwell"",
+  ""PLAYER_REGISTRY_ID"": ""b681e71e"",
+  ""RUNS"": 34,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""V Kohli"",
+  ""PLAYER_REGISTRY_ID"": ""ba607b88"",
+  ""RUNS"": 119,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Azmatullah Omarzai"",
+  ""PLAYER_REGISTRY_ID"": ""8f6dd463"",
+  ""RUNS"": 46,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DJ Malan"",
+  ""PLAYER_REGISTRY_ID"": ""ad9c32a2"",
+  ""RUNS"": 32,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Naveen-ul-Haq"",
+  ""PLAYER_REGISTRY_ID"": ""c0c411cb"",
+  ""RUNS"": 5,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""HE van der Dussen"",
+  ""PLAYER_REGISTRY_ID"": ""9948e262"",
+  ""RUNS"": 30,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mehedi Hasan Miraz"",
+  ""PLAYER_REGISTRY_ID"": ""c58b0108"",
+  ""RUNS"": 33,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Abdullah Shafique"",
+  ""PLAYER_REGISTRY_ID"": ""fc2fffb5"",
+  ""RUNS"": 84,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Hasan Ali"",
+  ""PLAYER_REGISTRY_ID"": ""2911de16"",
+  ""RUNS"": 20,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""JM Bairstow"",
+  ""PLAYER_REGISTRY_ID"": ""abb83e27"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MJ Santner"",
+  ""PLAYER_REGISTRY_ID"": ""e4a0deae"",
+  ""RUNS"": 7,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Nazmul Hossain Shanto"",
+  ""PLAYER_REGISTRY_ID"": ""1274d7ab"",
+  ""RUNS"": 15,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""P Nissanka"",
+  ""PLAYER_REGISTRY_ID"": ""8ee36b18"",
+  ""RUNS"": 115,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mahmudullah"",
+  ""PLAYER_REGISTRY_ID"": ""bf1d7d3e"",
+  ""RUNS"": 87,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MP Stoinis"",
+  ""PLAYER_REGISTRY_ID"": ""d9273ee7"",
+  ""RUNS"": 46,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Fazalhaq Farooqi"",
+  ""PLAYER_REGISTRY_ID"": ""e9c7f0d0"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Rahmanullah Gurbaz"",
+  ""PLAYER_REGISTRY_ID"": ""0bacade8"",
+  ""RUNS"": 91,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""BKG Mendis"",
+  ""PLAYER_REGISTRY_ID"": ""5d1e7582"",
+  ""RUNS"": 20,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Rahmat Shah"",
+  ""PLAYER_REGISTRY_ID"": ""f9c29fcd"",
+  ""RUNS"": 39,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""HC Brook"",
+  ""PLAYER_REGISTRY_ID"": ""4ae1755b"",
+  ""RUNS"": 66,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""AU Rashid"",
+  ""PLAYER_REGISTRY_ID"": ""249d60c9"",
+  ""RUNS"": 20,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""JE Root"",
+  ""PLAYER_REGISTRY_ID"": ""a343262c"",
+  ""RUNS"": 11,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mohammad Nabi"",
+  ""PLAYER_REGISTRY_ID"": ""62af8546"",
+  ""RUNS"": 16,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""RJW Topley"",
+  ""PLAYER_REGISTRY_ID"": ""8db7f47f"",
+  ""RUNS"": 15,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MP O'Dowd"",
+  ""PLAYER_REGISTRY_ID"": ""b699df47"",
+  ""RUNS"": 34,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Hashmatullah Shahidi"",
+  ""PLAYER_REGISTRY_ID"": ""c2a46cb4"",
+  ""RUNS"": 22,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""KL Rahul"",
+  ""PLAYER_REGISTRY_ID"": ""b17e2f24"",
+  ""RUNS"": 53,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""C Karunaratne"",
+  ""PLAYER_REGISTRY_ID"": ""fb3e0d39"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""TWM Latham"",
+  ""PLAYER_REGISTRY_ID"": ""e824e6ee"",
+  ""RUNS"": 68,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""CBRLS Kumara"",
+  ""PLAYER_REGISTRY_ID"": ""4751caa3"",
+  ""RUNS"": 4,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""M Labuschagne"",
+  ""PLAYER_REGISTRY_ID"": ""fa433be6"",
+  ""RUNS"": 94,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""KS Williamson"",
+  ""PLAYER_REGISTRY_ID"": ""d027ba9f"",
+  ""RUNS"": 78,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""GD Phillips"",
+  ""PLAYER_REGISTRY_ID"": ""9a46c4e5"",
+  ""RUNS"": 87,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Shakib Al Hasan"",
+  ""PLAYER_REGISTRY_ID"": ""7dc35884"",
+  ""RUNS"": 40,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Shadab Khan"",
+  ""PLAYER_REGISTRY_ID"": ""9de62878"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Haris Rauf"",
+  ""PLAYER_REGISTRY_ID"": ""24bb1c2f"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""DN Wellalage"",
+  ""PLAYER_REGISTRY_ID"": ""736123bb"",
+  ""RUNS"": 2,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""M Theekshana"",
+  ""PLAYER_REGISTRY_ID"": ""f24c6701"",
+  ""RUNS"": 0,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""SS Iyer"",
+  ""PLAYER_REGISTRY_ID"": ""85ec8e33"",
+  ""RUNS"": 72,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Iftikhar Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""29e253dd"",
+  ""RUNS"": 30,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Liton Das"",
+  ""PLAYER_REGISTRY_ID"": ""0404d43c"",
+  ""RUNS"": 66,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Tanzid Hasan"",
+  ""PLAYER_REGISTRY_ID"": ""80fe764d"",
+  ""RUNS"": 67,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mustafizur Rahman"",
+  ""PLAYER_REGISTRY_ID"": ""0a8fce53"",
+  ""RUNS"": 5,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mohammad Nawaz"",
+  ""PLAYER_REGISTRY_ID"": ""3086f7a4"",
+  ""RUNS"": 18,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""RG Sharma"",
+  ""PLAYER_REGISTRY_ID"": ""740742ef"",
+  ""RUNS"": 134,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MDKJ Perera"",
+  ""PLAYER_REGISTRY_ID"": ""f21043a5"",
+  ""RUNS"": 83,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""L Ngidi"",
+  ""PLAYER_REGISTRY_ID"": ""f834dcfc"",
+  ""RUNS"": 7,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""A Dutt"",
+  ""PLAYER_REGISTRY_ID"": ""803dbf1d"",
+  ""RUNS"": 32,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MS Chapman"",
+  ""PLAYER_REGISTRY_ID"": ""7fa12533"",
+  ""RUNS"": 25,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Saud Shakeel"",
+  ""PLAYER_REGISTRY_ID"": ""d07c1b2f"",
+  ""RUNS"": 36,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MA Wood"",
+  ""PLAYER_REGISTRY_ID"": ""8d92a2c3"",
+  ""RUNS"": 18,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Mujeeb Ur Rahman"",
+  ""PLAYER_REGISTRY_ID"": ""7d92277a"",
+  ""RUNS"": 32,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""AT Nidamanuru"",
+  ""PLAYER_REGISTRY_ID"": ""a319edf8"",
+  ""RUNS"": 29,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""MADI Hemantha"",
+  ""PLAYER_REGISTRY_ID"": ""58431ca0"",
+  ""RUNS"": 4,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""SPD Smith"",
+  ""PLAYER_REGISTRY_ID"": ""30a45b23"",
+  ""RUNS"": 26,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""LV van Beek"",
+  ""PLAYER_REGISTRY_ID"": ""782fb776"",
+  ""RUNS"": 69,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Usama Mir"",
+  ""PLAYER_REGISTRY_ID"": ""6dd8b88c"",
+  ""RUNS"": 0,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 3,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""JP Inglis"",
+  ""PLAYER_REGISTRY_ID"": ""989889ff"",
+  ""RUNS"": 76,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""LS Livingstone"",
+  ""PLAYER_REGISTRY_ID"": ""50c6bc2b"",
+  ""RUNS"": 10,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""CR Woakes"",
+  ""PLAYER_REGISTRY_ID"": ""4c5d73db"",
+  ""RUNS"": 9,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""SA Edwards"",
+  ""PLAYER_REGISTRY_ID"": ""b59db04f"",
+  ""RUNS"": 94,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""JC Buttler"",
+  ""PLAYER_REGISTRY_ID"": ""99b75528"",
+  ""RUNS"": 9,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""BFW de Leede"",
+  ""PLAYER_REGISTRY_ID"": ""fc4375ef"",
+  ""RUNS"": 8,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Rashid Khan"",
+  ""PLAYER_REGISTRY_ID"": ""5f547c8b"",
+  ""RUNS"": 31,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Nasum Ahmed"",
+  ""PLAYER_REGISTRY_ID"": ""37654b75"",
+  ""RUNS"": 14,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Ibrahim Zadran"",
+  ""PLAYER_REGISTRY_ID"": ""d4550956"",
+  ""RUNS"": 42,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""SM Curran"",
+  ""PLAYER_REGISTRY_ID"": ""e94915e6"",
+  ""RUNS"": 10,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""G Coetzee"",
+  ""PLAYER_REGISTRY_ID"": ""3204c99f"",
+  ""RUNS"": 22,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""WA Young"",
+  ""PLAYER_REGISTRY_ID"": ""8afe73e2"",
+  ""RUNS"": 54,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Shubman Gill"",
+  ""PLAYER_REGISTRY_ID"": ""b4b99816"",
+  ""RUNS"": 69,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""Imam-ul-Haq"",
+  ""PLAYER_REGISTRY_ID"": ""40c041ea"",
+  ""RUNS"": 106,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 1,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""PA van Meekeren"",
+  ""PLAYER_REGISTRY_ID"": ""4557dc54"",
+  ""RUNS"": 4,
+  ""YEAR"": 2023
+}"
+trends,"{
+  ""MATCHES_BATTED"": 2,
+  ""MONTH"": 10,
+  ""PLAYER_NAME"": ""KIC Asalanka"",
+  ""PLAYER_REGISTRY_ID"": ""732c038e"",
+  ""RUNS"": 69,
+  ""YEAR"": 2023
+}"
+quality,"{
+  ""CHECK_NAME"": ""Source matches available"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Match attributes agree with raw"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Delivery counts and runs agree with raw per match"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Unique match keys"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Unique delivery keys"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Unique player participation keys"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Required match fields"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Required delivery fields"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Nonnegative runs and correct run components"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Legal delivery flags"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Wicket event counts"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Player identities present"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Fact matches cover clean matches"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Fact delivery values agree with clean"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Unique fact match keys"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Unique fact delivery keys"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Fact match dimension keys present"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Fact delivery dimension keys resolve"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+quality,"{
+  ""CHECK_NAME"": ""Bowler wickets reconcile"",
+  ""STATUS"": ""PASS"",
+  ""VIOLATIONS"": 0
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-12"",
+  ""MATCH_ID"": ""1384401"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""South Africa"",
+  ""TEAM_B"": ""Australia""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-13"",
+  ""MATCH_ID"": ""1384402"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Bangladesh"",
+  ""TEAM_B"": ""New Zealand""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-14"",
+  ""MATCH_ID"": ""1384403"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Pakistan"",
+  ""TEAM_B"": ""India""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-15"",
+  ""MATCH_ID"": ""1384404"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Afghanistan"",
+  ""TEAM_B"": ""England""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-16"",
+  ""MATCH_ID"": ""1384405"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Sri Lanka"",
+  ""TEAM_B"": ""Australia""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-17"",
+  ""MATCH_ID"": ""1384406"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Netherlands"",
+  ""TEAM_B"": ""South Africa""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-18"",
+  ""MATCH_ID"": ""1384407"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""New Zealand"",
+  ""TEAM_B"": ""Afghanistan""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-19"",
+  ""MATCH_ID"": ""1384408"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Bangladesh"",
+  ""TEAM_B"": ""India""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-20"",
+  ""MATCH_ID"": ""1384409"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Australia"",
+  ""TEAM_B"": ""Pakistan""
+}"
+matches,"{
+  ""MATCH_DATE"": ""2023-10-21"",
+  ""MATCH_ID"": ""1384410"",
+  ""SOURCE_REVISION"": 1,
+  ""TEAM_A"": ""Netherlands"",
+  ""TEAM_B"": ""Sri Lanka""
+}"
+runs,"{
+  ""DELIVERY_COUNT"": 5448,
+  ""FINISHED_AT"": ""2026-12-08 10:49:09.096 -0800"",
+  ""MATCH_COUNT"": 10,
+  ""STARTED_AT"": ""2026-12-08 10:48:57.238 -0800"",
+  ""STATUS"": ""SUCCEEDED""
+}"
+runs,"{
+  ""DELIVERY_COUNT"": 5448,
+  ""FINISHED_AT"": ""2026-12-08 10:47:36.444 -0800"",
+  ""MATCH_COUNT"": 10,
+  ""STARTED_AT"": ""2026-12-08 10:47:25.119 -0800"",
+  ""STATUS"": ""SUCCEEDED""
+}"

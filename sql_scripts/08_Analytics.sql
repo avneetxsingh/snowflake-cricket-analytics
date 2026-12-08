@@ -1,3 +1,5 @@
+USE WAREHOUSE CRICKET_WH;
+
 -- Reporting views exclude super overs from player and innings aggregates.
 CREATE OR REPLACE VIEW CRICKET_DB.CONSUMPTION.BATTING_SUMMARY_V AS
 SELECT p.PLAYER_REGISTRY_ID, p.PLAYER_NAME,

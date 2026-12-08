@@ -1,0 +1,3 @@
+name,state,warehouse
+TASK_LOAD_RAW,suspended,COMPUTE_WH
+TASK_RUN_PIPELINE,suspended,CRICKET_WH
