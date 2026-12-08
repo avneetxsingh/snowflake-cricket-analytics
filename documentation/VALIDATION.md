@@ -38,11 +38,11 @@ The verified matches run from 12 to 21 October 2023. They are a partial World Cu
 - [Independent source totals per match](evidence/source_reconciliation.csv)
 - [Complete reporting export](../dashboard/export.csv)
 
-The CSVs are saved evidence, not live status. Source data and data-derived outputs are attributed to Cricsheet under the Open Data Commons Attribution License 1.0.
+The CSVs record the verification run. See the [data and tutorial credits](../NOTICE.md) for attribution.
 
 ## Limits of this verification
 
-- The browser extension did not permit local file upload. The test used the 10 matches already staged in Snowflake; loading the remaining 23 local match files is pending.
+- Verification used the 10 matches already staged in Snowflake. The other 23 files in the manifest are outside this run.
 - Setup was run in the existing project database, not an empty Snowflake account.
 - Revised-match deletion handling is implemented by full refresh from the latest revision, but a deliberately corrected source file was not injected in this test.
 - Failure logging and exception propagation are implemented; a deliberate malformed-file/failure recovery test was not performed.
