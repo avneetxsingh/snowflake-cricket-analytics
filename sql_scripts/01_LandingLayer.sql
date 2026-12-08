@@ -1,0 +1,9 @@
+-- One JSON object per match; keep the innings array intact.
+USE WAREHOUSE CRICKET_WH;
+CREATE FILE FORMAT IF NOT EXISTS CRICKET_DB.LAND.JSON_FILE_FORMAT
+    TYPE = JSON COMPRESSION = AUTO STRIP_OUTER_ARRAY = FALSE;
+CREATE STAGE IF NOT EXISTS CRICKET_DB.LAND.MY_STG
+    FILE_FORMAT = CRICKET_DB.LAND.JSON_FILE_FORMAT;
+-- Upload numeric match files through Snowsight before continuing.
+-- Do not upload __MACOSX folders or ._ files.
+LIST @CRICKET_DB.LAND.MY_STG;
